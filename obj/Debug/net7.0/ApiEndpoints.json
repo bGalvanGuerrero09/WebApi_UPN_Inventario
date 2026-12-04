@@ -1,0 +1,204 @@
+[
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.CombosController",
+    "Method": "ListarArea",
+    "RelativePath": "api/Combos/ListarArea",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.CombosController",
+    "Method": "ListarTipo",
+    "RelativePath": "api/Combos/ListarTipo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.CombosController",
+    "Method": "ListarUnidad",
+    "RelativePath": "api/Combos/ListarUnidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.CombosController",
+    "Method": "ListarUsuario",
+    "RelativePath": "api/Combos/ListarUsuario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.InventarioController",
+    "Method": "InsertarInventario",
+    "RelativePath": "api/Inventario/InsertarInventario",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "WebApi_UPN_Inventario.Models.Inventario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.InventarioController",
+    "Method": "ListarInventario",
+    "RelativePath": "api/Inventario/ListarInventario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.InventarioController",
+    "Method": "ListarInventarioxProducto",
+    "RelativePath": "api/Inventario/ListarInventarioxProducto/{cod_producto}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cod_producto",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.InventarioController",
+    "Method": "ListarInventarioxUsuario",
+    "RelativePath": "api/Inventario/ListarInventarioxUsuario/{cod_producto}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cod_usuario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cod_producto",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.LogueoController",
+    "Method": "LogueoUsuario",
+    "RelativePath": "api/Logueo/LogueoUsuario/{cod_usuario}/{dsc_clave}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cod_usuario",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dsc_clave",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.ProductoController",
+    "Method": "ActualizarProducto",
+    "RelativePath": "api/Producto/ActualizarProducto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "WebApi_UPN_Inventario.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.ProductoController",
+    "Method": "InsertarProducto",
+    "RelativePath": "api/Producto/InsertarProducto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "WebApi_UPN_Inventario.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.ProductoController",
+    "Method": "ListarProducto",
+    "RelativePath": "api/Producto/ListarProducto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.ProductoController",
+    "Method": "ObtenerProducto",
+    "RelativePath": "api/Producto/ObtenerProducto/{cod_producto}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cod_producto",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi_UPN_Inventario.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[WebApi_UPN_Inventario.WeatherForecast, WebApi_UPN_Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "OkaTo/6VLFJTIF5UW6/gZHOYRI1URX8zhnoW9Wgvhw8=",
+  "Source": "WebApi_UPN_Inventario",
+  "BasePath": "_content/WebApi_UPN_Inventario",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

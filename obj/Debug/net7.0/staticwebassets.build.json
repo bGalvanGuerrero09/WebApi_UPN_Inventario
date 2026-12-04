@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Wmsms3B4aKZ8tF5InaI9KCPSyePkUDUiXm1BrQi7UM4=",
+  "Source": "WebApi_UPN_Inventario",
+  "BasePath": "_content/WebApi_UPN_Inventario",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
